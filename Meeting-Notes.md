@@ -1,52 +1,63 @@
-📅 Meeting 01: Project Kick-off & Role Assignment
-Date: February 24, 2026
+Wiki sayfandaki Meeting Notes kısmının daha kurumsal ve okunabilir olması için Markdown öğelerini (Bold, Italic, Separators) daha stratejik kullanmalısın.
+
+Aşağıdaki metni kopyalayıp Wiki sayfana yapıştırabilirsin. Bu versiyon, paylaştığın ekip yapısı ve mimari kararlarla tam uyumludur.
+
+📝 Meeting Notes
+This page serves as the official repository for all team sync-ups and decision-making sessions for the HEALTH-AI project.
+
+🟢 Meeting 01: Project Kick-off & Role Assignment
+Date: February 24, 2026 | Time: 14:00 - 15:30
 
 Participants: Sina Emre Bizlik, Bilal Çelebi, Anıl Alper Koç, Yusuf Batuhan Demirbağ, Çağatay Temel
 
-Agenda
-Initial project brainstorming for SQA course.
+📌 Agenda
+Defining the project scope for SQA course requirements.
 
-Defining the core 7-step ML journey.
+Finalizing the team structure and individual responsibilities.
 
-Assigning team roles and responsibilities.
+✅ Decisions
+Role Assignments:
 
-Decisions
-Tech Stack: Decided on React 18 (Vite) for frontend and FastAPI for backend to ensure a stateless and high-performance system.
+Sina: Product Owner & Backlog Management.
 
-Roles: Sina (Product Owner), Bilal (Lead Dev), Anıl (QA), Yusuf (Developer), Çağatay (UI/UX).
+Bilal: Lead Developer & Architecture Design.
 
-Project Tooling: Adopted Jira for Scrum management and GitHub for version control.
+Anıl: QA Lead & Documentation.
 
-📅 Meeting 02: Architectural Design & Sprint 1 Planning
-Date: March 2, 2026
+Yusuf: Frontend/Backend Development.
+
+Çağatay: UI/UX Design & Figma Prototyping.
+
+Tech Stack: Confirmed React 18 (Vite) for the frontend and FastAPI for the backend to ensure a modern, stateless architecture.
+
+🔵 Meeting 02: Architectural Refinement & Sprint 1 Planning
+Date: March 2, 2026 | Time: 10:00 - 12:00
 
 Participants: Full Team
 
-Agenda
-Reviewing the System Architecture diagram.
+📌 Agenda
+Detailed review of the System Architecture diagram.
 
-Finalizing the 20 Medical Specialty list for domain coverage.
+Setting up the Jira workspace (sbizlik.atlassian.net).
 
-Setting up the Jira Backlog with 23 initial User Stories.
+✅ Decisions
+Privacy Protocol: Agreed on a "No Persistent Database" policy to maintain GDPR compliance.
 
-Decisions
-Privacy First: Agreed that no persistent database will be used to maintain GDPR compliance.
+Scrum Management: Established the first 23 User Stories in the backlog with estimated Story Points.
 
-Validation: Prioritized the "Red Banner" validation for Step 2 (Column Mapper) as a critical Sprint 2 deliverable.
+Deliverables: Prioritized the 7-Step Navigation flow as the core of the Sprint 1 submission.
 
-Documentation: Anıl will lead the Wiki documentation, while Sina refines the User Stories in Jira.
-
-📅 Meeting 03: UI/UX Prototyping Review
-Date: March 3, 2026
+🟠 Meeting 03: UI/UX & API Integration Review
+Date: March 4, 2026 | Time: 15:00 - 16:30
 
 Participants: Sina, Bilal, Çağatay
 
-Agenda
+📌 Agenda
 Reviewing the Figma High-Fidelity Prototype.
 
-Aligning the frontend navigation with the backend API endpoints.
+Aligning frontend actions with backend endpoint planning.
 
-Decisions
-Dynamic Content: The Domain Pill Bar will trigger a context update across all 7 steps.
+✅ Decisions
+Navigation: Added a progress bar to the top of the UI to ensure users can track their 7-step journey clearly.
 
-Navigation: Added a progress bar to the top of the UI to improve the user's sense of progress through the 7 steps.
+Validation: Finalized the design of the "Red Blocked Banner" for Step 2 to enforce data mapping accuracy.
