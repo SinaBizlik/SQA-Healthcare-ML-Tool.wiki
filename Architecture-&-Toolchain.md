@@ -1,14 +1,2 @@
 <img width="739" height="1020" alt="architecture" src="https://github.com/user-attachments/assets/cf0d0b42-9ccd-4a45-82c0-4ed64ccb027f" />
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Category | Tool | Purpose
--- | -- | --
-Project Management | Jira | Sprint planning, User Story tracking (US-001 to US-023), and Burndown metrics.
-Version Control | GitHub | Source code management, collaborative code reviews, and Wiki documentation.
-Design & UI/UX | Figma | High-fidelity prototyping and user flow visualization for the 7-step journey.
-Development | React / FastAPI | Frontend and Backend implementation as per architecture requirements.
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+System Architecture OverviewThe HEALTH-AI platform utilizes a modular, three-tier architecture designed to provide a stateless and privacy-first experience for healthcare professionals. The system is built to handle end-to-end Machine Learning workflows, from clinical context selection to ethical auditing.Layered Components1. Frontend Layer (React 18 + Vite)7-Step Navigation: Guides users through a structured journey from Step 0 (Domain Selection) to Step 7 (Deployment).Clinical Context Engine: Dynamically updates content based on the selected medical specialty (Cardiology, Oncology, etc.).Privacy-First Design: Includes mandatory privacy notices and stateless interaction to ensure data protection on all screens.2. Backend Layer (FastAPI)Stateless REST API: Handles requests via JSON over HTTPS, ensuring no persistent storage of patient data.Validation Service: Enforces technical constraints such as file size and row limits during the data upload phase.Data Manager: Manages temporary in-memory sessions to process datasets during the active workflow only.3. Machine Learning Layer (scikit-learn)Pipeline Execution: Coordinates the preprocessing, training, evaluation, and explanation phases.Model Coverage: Supports 6 core AI algorithms including KNN, SVM, Decision Tree, Random Forest, Logistic Regression, and Naive Bayes.Clinical Metrics: Generates medical-grade performance reports featuring Accuracy, Sensitivity, Specificity, and Confusion Matrices.
