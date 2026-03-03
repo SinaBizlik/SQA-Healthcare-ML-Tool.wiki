@@ -2,12 +2,12 @@
 This page serves as the official repository for all team sync-ups and decision-making sessions for the HEALTH-AI project.
 
 🟢 Meeting 01: Project Kick-off & Role Assignment
-Date: February 24, 2026 | Time: 14:00 - 15:30
+Date: February 24, 2026
 
 Participants: Sina Emre Bizlik, Bilal Çelebi, Anıl Alper Koç, Yusuf Batuhan Demirbağ, Çağatay Temel
 
 📌 Agenda
-Defining the project scope for SQA course requirements.
+Defining the project scope according to SQA course requirements.
 
 Finalizing the team structure and individual responsibilities.
 
@@ -27,7 +27,7 @@ Yusuf: Frontend/Backend Development.
 Tech Stack: Confirmed React 18 (Vite) for the frontend and FastAPI for the backend to ensure a modern, stateless architecture.
 
 🔵 Meeting 02: Architectural Refinement & Sprint 1 Planning
-Date: March 2, 2026 | Time: 10:00 - 12:00
+Date: March 2, 2026
 
 Participants: Full Team
 
@@ -44,7 +44,7 @@ Scrum Management: Established the first 23 User Stories in the backlog with esti
 Deliverables: Prioritized the 7-Step Navigation flow as the core of the Sprint 1 submission.
 
 🟠 Meeting 03: UI/UX & API Integration Review
-Date: March 4, 2026 | Time: 15:00 - 16:30
+Date: March 3, 2026
 
 Participants: Sina, Bilal, Çağatay
 
