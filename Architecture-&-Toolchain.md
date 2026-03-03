@@ -5,12 +5,19 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body>
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
 Category | Tool | Purpose
 -- | -- | --
 Project Management | Jira | Sprint planning, User Story tracking (US-001 to US-023), and Burndown metrics.
 Version Control | GitHub | Source code management, collaborative code reviews, and Wiki documentation.
 Design & UI/UX | Figma | High-fidelity prototyping and user flow visualization for the 7-step journey.
 Development | React / FastAPI | Frontend and Backend implementation as per architecture requirements.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 </body></html><!--EndFragment-->
 </body>
