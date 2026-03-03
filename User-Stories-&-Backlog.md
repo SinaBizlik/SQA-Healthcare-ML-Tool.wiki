@@ -34,7 +34,7 @@ Our backlog is prioritized based on medical safety and educational impact. All s
 
 ---
 
-## 🖼️ Jira Backlog Screenshot
-*(Refer to the image below for the real-time status of our development tasks in Jira)*
+## 🚀 Live Project Tracking
+Our active development and sprint progress can be tracked in real-time via the following link:
 
-<img src="https://github.com/user-attachments/assets/5311dd..." width="100%" alt="Jira Backlog Screenshot" />
+🔗 **[HEALTH-AI Official Jira Board](https://sbizlik.atlassian.net/browse/SCRUM-1)**
