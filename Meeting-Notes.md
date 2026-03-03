@@ -1,7 +1,3 @@
-Wiki sayfandaki Meeting Notes kısmının daha kurumsal ve okunabilir olması için Markdown öğelerini (Bold, Italic, Separators) daha stratejik kullanmalısın.
-
-Aşağıdaki metni kopyalayıp Wiki sayfana yapıştırabilirsin. Bu versiyon, paylaştığın ekip yapısı ve mimari kararlarla tam uyumludur.
-
 📝 Meeting Notes
 This page serves as the official repository for all team sync-ups and decision-making sessions for the HEALTH-AI project.
 
