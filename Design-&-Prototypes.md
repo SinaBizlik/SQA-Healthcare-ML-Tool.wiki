@@ -10,7 +10,7 @@ Validation: Strict UI constraints to prevent data mapping errors (Sprint 2 focus
 2. Interactive Prototype
 You can access the full high-fidelity interactive prototype via the link below:
 
-👉 [View High-Fidelity Prototype on Figma](https://www.figma.com/proto/K7sliw55NE5jPQohvG1Ff7/Untitled?node-id=0-1&t=TX79QFQZrnxTcy0Z-1)
+👉https://www.figma.com/design/K7sliw55NE5jPQohvG1Ff7/Untitled?node-id=0-1&t=TX79QFQZrnxTcy0Z-1
 
 3. Key Journey Screens
 Step 1: Clinical Context & Specialty Selection
