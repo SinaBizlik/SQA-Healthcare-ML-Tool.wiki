@@ -4,7 +4,7 @@ This page documents our agile management process. We use the **Scrum** methodolo
 ---
 
 ## 🔗 Project Management Links
-* **Jira Board:**[ [sbizlik.atlassian.net - Project SCRUM](https://sbizlik.atlassian.net/browse/SCRUM-1)](https://sbizlik.atlassian.net/jira/software/projects/SCRUM/boards/)
+* **Jira Board:**https://sbizlik.atlassian.net/jira/software/projects/SCRUM/boards/1
 * **Project Tooling:** Jira Cloud for issue tracking and Sprint management.
 
 ---
